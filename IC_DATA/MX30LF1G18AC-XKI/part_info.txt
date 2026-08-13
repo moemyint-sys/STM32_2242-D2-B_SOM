@@ -1,0 +1,9 @@
+Manufacturer=Macronix
+PartNumber=MX30LF1G18AC-XKI
+PartCategory=Integrated Circuit
+PackageCategory=BGA
+PinCount=63
+Version=1.1
+Released=2024-10-18 11:08:17
+Downloaded=2024-10-29 15:53:05
+3D=Y

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP MX30LF1G18AC-XKI
+D  1G-bit SLC NAND Flash - Bus: x8 - Page size: (2048+64) byte, - Block size: (128K+4K) byte,  ONFI 1.0 compliant  Multiplexed Command/Address/Data  User Redundancy  - 64-byte attached to each page  Fast Read Access - Latency of array to register: 25us - Sequential read: 20ns  Cache Read Support  Page Program Operation - Page program time: 300us( typ.)  Cache Program Support  Block Erase Operation  - Block erase time: 1ms (typ.)  Single Voltage Operation: - VCC: 2.7 - 3.6V  Low P
+K
+F https://componentsearchengine.com/Datasheets/2/MX30LF1G18AC-XKI.pdf
+$ENDCMP
+#
+#End Doc Library
